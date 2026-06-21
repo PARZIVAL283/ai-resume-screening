@@ -1,0 +1,1001 @@
+Job,Category,Score
+Speech Therapist,PUBLIC-RELATIONS,5.53
+Speech Therapist,CONSTRUCTION,4.08
+Speech Therapist,BPO,5.02
+Speech Therapist,INFORMATION-TECHNOLOGY,3.06
+Speech Therapist,ADVOCATE,7.02
+Speech Therapist,ARTS,4.38
+Speech Therapist,CONSULTANT,3.8
+Speech Therapist,TEACHER,4.61
+Speech Therapist,DESIGNER,2.91
+Speech Therapist,ENGINEERING,4.08
+Speech Therapist,DIGITAL-MEDIA,6.7
+Speech Therapist,DESIGNER,4.31
+Speech Therapist,CHEF,3.95
+Speech Therapist,APPAREL,6.34
+Speech Therapist,BUSINESS-DEVELOPMENT,3.86
+Speech Therapist,FINANCE,3.55
+Speech Therapist,CHEF,2.39
+Speech Therapist,INFORMATION-TECHNOLOGY,6.08
+Speech Therapist,CONSULTANT,5.24
+Speech Therapist,ADVOCATE,7.81
+Speech Therapist,HR,5.51
+Speech Therapist,AVIATION,4.99
+Speech Therapist,CONSTRUCTION,5.57
+Speech Therapist,ARTS,3.72
+Speech Therapist,ADVOCATE,7.87
+Speech Therapist,ACCOUNTANT,1.9
+Speech Therapist,SALES,3.76
+Speech Therapist,CONSULTANT,7.77
+Speech Therapist,ADVOCATE,6.97
+Speech Therapist,AVIATION,4.61
+Speech Therapist,AVIATION,3.68
+Speech Therapist,ARTS,5.44
+Speech Therapist,CHEF,2.52
+Speech Therapist,HEALTHCARE,4.62
+Speech Therapist,CONSTRUCTION,4.91
+Speech Therapist,TEACHER,10.5
+Speech Therapist,ACCOUNTANT,1.89
+Speech Therapist,AVIATION,2.6
+Speech Therapist,CONSTRUCTION,3.16
+Speech Therapist,INFORMATION-TECHNOLOGY,4.5
+Speech Therapist,ARTS,3.99
+Speech Therapist,BANKING,4.13
+Speech Therapist,AVIATION,1.02
+Speech Therapist,CHEF,3.57
+Speech Therapist,HR,2.81
+Speech Therapist,FITNESS,6.51
+Speech Therapist,BANKING,4.86
+Speech Therapist,TEACHER,3.68
+Speech Therapist,HEALTHCARE,6.22
+Speech Therapist,BANKING,10.99
+Speech Therapist,SALES,2.6
+Speech Therapist,CHEF,6.91
+Speech Therapist,ENGINEERING,0.91
+Speech Therapist,DESIGNER,2.76
+Speech Therapist,HR,5.51
+Speech Therapist,ADVOCATE,7.67
+Speech Therapist,CONSULTANT,3.49
+Speech Therapist,ENGINEERING,2.63
+Speech Therapist,HEALTHCARE,9.18
+Speech Therapist,CHEF,3.85
+Speech Therapist,INFORMATION-TECHNOLOGY,5.34
+Speech Therapist,HEALTHCARE,6.34
+Speech Therapist,ACCOUNTANT,2.78
+Speech Therapist,APPAREL,4.34
+Speech Therapist,AVIATION,6.7
+Speech Therapist,INFORMATION-TECHNOLOGY,6.27
+Speech Therapist,DIGITAL-MEDIA,6.11
+Speech Therapist,FINANCE,4.68
+Speech Therapist,PUBLIC-RELATIONS,7.8
+Speech Therapist,CHEF,2.45
+Speech Therapist,FINANCE,0.86
+Speech Therapist,CHEF,4.38
+Speech Therapist,ENGINEERING,4.47
+Speech Therapist,FINANCE,2.13
+Speech Therapist,DIGITAL-MEDIA,5.75
+Speech Therapist,FINANCE,1.69
+Speech Therapist,BUSINESS-DEVELOPMENT,3.68
+Speech Therapist,CHEF,2.09
+Speech Therapist,AVIATION,1.7
+Speech Therapist,PUBLIC-RELATIONS,5.33
+Speech Therapist,AVIATION,3.02
+Speech Therapist,ACCOUNTANT,2.7
+Speech Therapist,FITNESS,5.83
+Speech Therapist,ADVOCATE,6.52
+Speech Therapist,DIGITAL-MEDIA,6.62
+Speech Therapist,ACCOUNTANT,2.24
+Speech Therapist,AVIATION,4.22
+Speech Therapist,INFORMATION-TECHNOLOGY,3.04
+Speech Therapist,FITNESS,6.33
+Speech Therapist,PUBLIC-RELATIONS,8.53
+Speech Therapist,ADVOCATE,4.26
+Speech Therapist,BUSINESS-DEVELOPMENT,4.17
+Speech Therapist,TEACHER,7.03
+Speech Therapist,APPAREL,4.08
+Speech Therapist,TEACHER,7.35
+Speech Therapist,BUSINESS-DEVELOPMENT,3.84
+Speech Therapist,APPAREL,8.52
+Speech Therapist,TEACHER,9.1
+Speech Therapist,AUTOMOBILE,6.19
+Speech Therapist,CONSULTANT,7.64
+Operations Manager,PUBLIC-RELATIONS,3.57
+Operations Manager,CONSTRUCTION,12.65
+Operations Manager,BPO,7.98
+Operations Manager,INFORMATION-TECHNOLOGY,8.18
+Operations Manager,ADVOCATE,12.62
+Operations Manager,ARTS,6.13
+Operations Manager,CONSULTANT,12.81
+Operations Manager,TEACHER,6.79
+Operations Manager,DESIGNER,12.19
+Operations Manager,ENGINEERING,10.48
+Operations Manager,DIGITAL-MEDIA,6.67
+Operations Manager,DESIGNER,11.25
+Operations Manager,CHEF,14.95
+Operations Manager,APPAREL,4.41
+Operations Manager,BUSINESS-DEVELOPMENT,3.61
+Operations Manager,FINANCE,12.49
+Operations Manager,CHEF,11.33
+Operations Manager,INFORMATION-TECHNOLOGY,11.35
+Operations Manager,CONSULTANT,13.15
+Operations Manager,ADVOCATE,4.06
+Operations Manager,HR,7.16
+Operations Manager,AVIATION,9.13
+Operations Manager,CONSTRUCTION,13.09
+Operations Manager,ARTS,15.83
+Operations Manager,ADVOCATE,5.35
+Operations Manager,ACCOUNTANT,10.22
+Operations Manager,SALES,11.53
+Operations Manager,CONSULTANT,9.63
+Operations Manager,ADVOCATE,8.14
+Operations Manager,AVIATION,10.32
+Operations Manager,AVIATION,11.99
+Operations Manager,ARTS,11.69
+Operations Manager,CHEF,15.31
+Operations Manager,HEALTHCARE,11.31
+Operations Manager,CONSTRUCTION,11.91
+Operations Manager,TEACHER,6.56
+Operations Manager,ACCOUNTANT,11.34
+Operations Manager,AVIATION,13.34
+Operations Manager,CONSTRUCTION,10.52
+Operations Manager,INFORMATION-TECHNOLOGY,11.72
+Operations Manager,ARTS,8.93
+Operations Manager,BANKING,8.09
+Operations Manager,AVIATION,11.79
+Operations Manager,CHEF,11.61
+Operations Manager,HR,9.17
+Operations Manager,FITNESS,4.18
+Operations Manager,BANKING,10.46
+Operations Manager,TEACHER,9.62
+Operations Manager,HEALTHCARE,5.4
+Operations Manager,BANKING,9.64
+Operations Manager,SALES,12.72
+Operations Manager,CHEF,11.79
+Operations Manager,ENGINEERING,6.39
+Operations Manager,DESIGNER,8.6
+Operations Manager,HR,10.16
+Operations Manager,ADVOCATE,10.09
+Operations Manager,CONSULTANT,6.88
+Operations Manager,ENGINEERING,13.78
+Operations Manager,HEALTHCARE,9.2
+Operations Manager,CHEF,11.24
+Operations Manager,INFORMATION-TECHNOLOGY,12.66
+Operations Manager,HEALTHCARE,7.39
+Operations Manager,ACCOUNTANT,9.11
+Operations Manager,APPAREL,13.06
+Operations Manager,AVIATION,31.08
+Operations Manager,INFORMATION-TECHNOLOGY,5.84
+Operations Manager,DIGITAL-MEDIA,1.34
+Operations Manager,FINANCE,8.43
+Operations Manager,PUBLIC-RELATIONS,8.04
+Operations Manager,CHEF,13.3
+Operations Manager,FINANCE,10.54
+Operations Manager,CHEF,6.98
+Operations Manager,ENGINEERING,6.61
+Operations Manager,FINANCE,12.85
+Operations Manager,DIGITAL-MEDIA,6.24
+Operations Manager,FINANCE,9.54
+Operations Manager,BUSINESS-DEVELOPMENT,12.12
+Operations Manager,CHEF,11.26
+Operations Manager,AVIATION,12.85
+Operations Manager,PUBLIC-RELATIONS,7.57
+Operations Manager,AVIATION,10.93
+Operations Manager,ACCOUNTANT,12.07
+Operations Manager,FITNESS,8.33
+Operations Manager,ADVOCATE,9.66
+Operations Manager,DIGITAL-MEDIA,4.02
+Operations Manager,ACCOUNTANT,12.88
+Operations Manager,AVIATION,12.2
+Operations Manager,INFORMATION-TECHNOLOGY,11.94
+Operations Manager,FITNESS,9.28
+Operations Manager,PUBLIC-RELATIONS,6.62
+Operations Manager,ADVOCATE,6.49
+Operations Manager,BUSINESS-DEVELOPMENT,8.34
+Operations Manager,TEACHER,5.32
+Operations Manager,APPAREL,11.36
+Operations Manager,TEACHER,5.64
+Operations Manager,BUSINESS-DEVELOPMENT,8.07
+Operations Manager,APPAREL,11.77
+Operations Manager,TEACHER,6.39
+Operations Manager,AUTOMOBILE,10.54
+Operations Manager,CONSULTANT,7.6
+Back-End Developer,PUBLIC-RELATIONS,-0.75
+Back-End Developer,CONSTRUCTION,0.54
+Back-End Developer,BPO,3.76
+Back-End Developer,INFORMATION-TECHNOLOGY,10.95
+Back-End Developer,ADVOCATE,0.64
+Back-End Developer,ARTS,1.92
+Back-End Developer,CONSULTANT,4.2
+Back-End Developer,TEACHER,0.72
+Back-End Developer,DESIGNER,6.84
+Back-End Developer,ENGINEERING,4.41
+Back-End Developer,DIGITAL-MEDIA,0.93
+Back-End Developer,DESIGNER,3.79
+Back-End Developer,CHEF,3.07
+Back-End Developer,APPAREL,3.6
+Back-End Developer,BUSINESS-DEVELOPMENT,3.36
+Back-End Developer,FINANCE,2.78
+Back-End Developer,CHEF,0.34
+Back-End Developer,INFORMATION-TECHNOLOGY,5.53
+Back-End Developer,CONSULTANT,6.4
+Back-End Developer,ADVOCATE,4.0
+Back-End Developer,HR,2.49
+Back-End Developer,AVIATION,2.66
+Back-End Developer,CONSTRUCTION,2.84
+Back-End Developer,ARTS,2.83
+Back-End Developer,ADVOCATE,1.68
+Back-End Developer,ACCOUNTANT,4.84
+Back-End Developer,SALES,4.1
+Back-End Developer,CONSULTANT,5.39
+Back-End Developer,ADVOCATE,3.06
+Back-End Developer,AVIATION,4.43
+Back-End Developer,AVIATION,3.46
+Back-End Developer,ARTS,3.91
+Back-End Developer,CHEF,2.2
+Back-End Developer,HEALTHCARE,4.61
+Back-End Developer,CONSTRUCTION,2.33
+Back-End Developer,TEACHER,1.05
+Back-End Developer,ACCOUNTANT,3.81
+Back-End Developer,AVIATION,2.29
+Back-End Developer,CONSTRUCTION,2.96
+Back-End Developer,INFORMATION-TECHNOLOGY,7.24
+Back-End Developer,ARTS,1.15
+Back-End Developer,BANKING,0.55
+Back-End Developer,AVIATION,1.06
+Back-End Developer,CHEF,2.36
+Back-End Developer,HR,2.72
+Back-End Developer,FITNESS,0.31
+Back-End Developer,BANKING,3.96
+Back-End Developer,TEACHER,2.18
+Back-End Developer,HEALTHCARE,2.82
+Back-End Developer,BANKING,2.66
+Back-End Developer,SALES,2.64
+Back-End Developer,CHEF,3.09
+Back-End Developer,ENGINEERING,1.73
+Back-End Developer,DESIGNER,7.07
+Back-End Developer,HR,2.65
+Back-End Developer,ADVOCATE,2.77
+Back-End Developer,CONSULTANT,3.39
+Back-End Developer,ENGINEERING,3.48
+Back-End Developer,HEALTHCARE,2.89
+Back-End Developer,CHEF,4.15
+Back-End Developer,INFORMATION-TECHNOLOGY,7.86
+Back-End Developer,HEALTHCARE,3.24
+Back-End Developer,ACCOUNTANT,5.9
+Back-End Developer,APPAREL,3.64
+Back-End Developer,AVIATION,2.89
+Back-End Developer,INFORMATION-TECHNOLOGY,6.0
+Back-End Developer,DIGITAL-MEDIA,1.07
+Back-End Developer,FINANCE,5.5
+Back-End Developer,PUBLIC-RELATIONS,1.83
+Back-End Developer,CHEF,0.3
+Back-End Developer,FINANCE,2.05
+Back-End Developer,CHEF,0.87
+Back-End Developer,ENGINEERING,2.36
+Back-End Developer,FINANCE,3.28
+Back-End Developer,DIGITAL-MEDIA,2.65
+Back-End Developer,FINANCE,1.74
+Back-End Developer,BUSINESS-DEVELOPMENT,4.64
+Back-End Developer,CHEF,1.73
+Back-End Developer,AVIATION,1.28
+Back-End Developer,PUBLIC-RELATIONS,0.45
+Back-End Developer,AVIATION,3.8
+Back-End Developer,ACCOUNTANT,3.03
+Back-End Developer,FITNESS,4.22
+Back-End Developer,ADVOCATE,4.29
+Back-End Developer,DIGITAL-MEDIA,0.37
+Back-End Developer,ACCOUNTANT,5.22
+Back-End Developer,AVIATION,5.1
+Back-End Developer,INFORMATION-TECHNOLOGY,8.26
+Back-End Developer,FITNESS,0.86
+Back-End Developer,PUBLIC-RELATIONS,1.92
+Back-End Developer,ADVOCATE,3.85
+Back-End Developer,BUSINESS-DEVELOPMENT,4.83
+Back-End Developer,TEACHER,1.72
+Back-End Developer,APPAREL,1.7
+Back-End Developer,TEACHER,1.25
+Back-End Developer,BUSINESS-DEVELOPMENT,1.27
+Back-End Developer,APPAREL,3.89
+Back-End Developer,TEACHER,0.37
+Back-End Developer,AUTOMOBILE,3.4
+Back-End Developer,CONSULTANT,4.76
+UX/UI Designer,PUBLIC-RELATIONS,2.76
+UX/UI Designer,CONSTRUCTION,4.51
+UX/UI Designer,BPO,5.39
+UX/UI Designer,INFORMATION-TECHNOLOGY,6.91
+UX/UI Designer,ADVOCATE,6.75
+UX/UI Designer,ARTS,2.91
+UX/UI Designer,CONSULTANT,5.43
+UX/UI Designer,TEACHER,3.17
+UX/UI Designer,DESIGNER,9.55
+UX/UI Designer,ENGINEERING,6.08
+UX/UI Designer,DIGITAL-MEDIA,4.27
+UX/UI Designer,DESIGNER,5.56
+UX/UI Designer,CHEF,6.7
+UX/UI Designer,APPAREL,2.93
+UX/UI Designer,BUSINESS-DEVELOPMENT,3.6
+UX/UI Designer,FINANCE,4.43
+UX/UI Designer,CHEF,5.84
+UX/UI Designer,INFORMATION-TECHNOLOGY,4.56
+UX/UI Designer,CONSULTANT,6.31
+UX/UI Designer,ADVOCATE,4.39
+UX/UI Designer,HR,4.31
+UX/UI Designer,AVIATION,5.11
+UX/UI Designer,CONSTRUCTION,4.96
+UX/UI Designer,ARTS,5.06
+UX/UI Designer,ADVOCATE,2.89
+UX/UI Designer,ACCOUNTANT,5.16
+UX/UI Designer,SALES,3.71
+UX/UI Designer,CONSULTANT,6.25
+UX/UI Designer,ADVOCATE,3.99
+UX/UI Designer,AVIATION,3.23
+UX/UI Designer,AVIATION,5.1
+UX/UI Designer,ARTS,6.0
+UX/UI Designer,CHEF,5.1
+UX/UI Designer,HEALTHCARE,4.85
+UX/UI Designer,CONSTRUCTION,3.63
+UX/UI Designer,TEACHER,3.05
+UX/UI Designer,ACCOUNTANT,4.3
+UX/UI Designer,AVIATION,4.36
+UX/UI Designer,CONSTRUCTION,5.1
+UX/UI Designer,INFORMATION-TECHNOLOGY,5.67
+UX/UI Designer,ARTS,2.99
+UX/UI Designer,BANKING,3.94
+UX/UI Designer,AVIATION,1.48
+UX/UI Designer,CHEF,4.45
+UX/UI Designer,HR,4.74
+UX/UI Designer,FITNESS,0.43
+UX/UI Designer,BANKING,4.41
+UX/UI Designer,TEACHER,0.5
+UX/UI Designer,HEALTHCARE,4.42
+UX/UI Designer,BANKING,3.43
+UX/UI Designer,SALES,5.19
+UX/UI Designer,CHEF,6.68
+UX/UI Designer,ENGINEERING,4.14
+UX/UI Designer,DESIGNER,8.62
+UX/UI Designer,HR,4.42
+UX/UI Designer,ADVOCATE,2.69
+UX/UI Designer,CONSULTANT,3.52
+UX/UI Designer,ENGINEERING,5.83
+UX/UI Designer,HEALTHCARE,4.54
+UX/UI Designer,CHEF,6.33
+UX/UI Designer,INFORMATION-TECHNOLOGY,7.15
+UX/UI Designer,HEALTHCARE,3.27
+UX/UI Designer,ACCOUNTANT,5.99
+UX/UI Designer,APPAREL,5.43
+UX/UI Designer,AVIATION,6.37
+UX/UI Designer,INFORMATION-TECHNOLOGY,4.33
+UX/UI Designer,DIGITAL-MEDIA,3.04
+UX/UI Designer,FINANCE,4.59
+UX/UI Designer,PUBLIC-RELATIONS,6.4
+UX/UI Designer,CHEF,5.14
+UX/UI Designer,FINANCE,4.5
+UX/UI Designer,CHEF,4.25
+UX/UI Designer,ENGINEERING,5.73
+UX/UI Designer,FINANCE,4.49
+UX/UI Designer,DIGITAL-MEDIA,5.39
+UX/UI Designer,FINANCE,4.34
+UX/UI Designer,BUSINESS-DEVELOPMENT,5.28
+UX/UI Designer,CHEF,2.52
+UX/UI Designer,AVIATION,3.19
+UX/UI Designer,PUBLIC-RELATIONS,3.41
+UX/UI Designer,AVIATION,3.64
+UX/UI Designer,ACCOUNTANT,4.63
+UX/UI Designer,FITNESS,3.8
+UX/UI Designer,ADVOCATE,4.46
+UX/UI Designer,DIGITAL-MEDIA,1.61
+UX/UI Designer,ACCOUNTANT,4.04
+UX/UI Designer,AVIATION,5.27
+UX/UI Designer,INFORMATION-TECHNOLOGY,7.55
+UX/UI Designer,FITNESS,2.63
+UX/UI Designer,PUBLIC-RELATIONS,2.16
+UX/UI Designer,ADVOCATE,3.15
+UX/UI Designer,BUSINESS-DEVELOPMENT,3.85
+UX/UI Designer,TEACHER,3.76
+UX/UI Designer,APPAREL,6.14
+UX/UI Designer,TEACHER,1.33
+UX/UI Designer,BUSINESS-DEVELOPMENT,6.81
+UX/UI Designer,APPAREL,4.26
+UX/UI Designer,TEACHER,2.92
+UX/UI Designer,AUTOMOBILE,2.64
+UX/UI Designer,CONSULTANT,4.53
+SEO Specialist,PUBLIC-RELATIONS,3.9
+SEO Specialist,CONSTRUCTION,4.94
+SEO Specialist,BPO,3.09
+SEO Specialist,INFORMATION-TECHNOLOGY,5.0
+SEO Specialist,ADVOCATE,4.92
+SEO Specialist,ARTS,1.95
+SEO Specialist,CONSULTANT,3.22
+SEO Specialist,TEACHER,2.36
+SEO Specialist,DESIGNER,6.21
+SEO Specialist,ENGINEERING,2.13
+SEO Specialist,DIGITAL-MEDIA,11.92
+SEO Specialist,DESIGNER,3.48
+SEO Specialist,CHEF,4.28
+SEO Specialist,APPAREL,2.12
+SEO Specialist,BUSINESS-DEVELOPMENT,11.71
+SEO Specialist,FINANCE,6.01
+SEO Specialist,CHEF,3.3
+SEO Specialist,INFORMATION-TECHNOLOGY,3.68
+SEO Specialist,CONSULTANT,6.72
+SEO Specialist,ADVOCATE,0.86
+SEO Specialist,HR,3.16
+SEO Specialist,AVIATION,2.28
+SEO Specialist,CONSTRUCTION,4.93
+SEO Specialist,ARTS,5.11
+SEO Specialist,ADVOCATE,2.38
+SEO Specialist,ACCOUNTANT,6.47
+SEO Specialist,SALES,3.74
+SEO Specialist,CONSULTANT,5.2
+SEO Specialist,ADVOCATE,4.16
+SEO Specialist,AVIATION,5.0
+SEO Specialist,AVIATION,4.91
+SEO Specialist,ARTS,6.12
+SEO Specialist,CHEF,3.94
+SEO Specialist,HEALTHCARE,7.35
+SEO Specialist,CONSTRUCTION,2.57
+SEO Specialist,TEACHER,1.76
+SEO Specialist,ACCOUNTANT,5.62
+SEO Specialist,AVIATION,5.54
+SEO Specialist,CONSTRUCTION,4.7
+SEO Specialist,INFORMATION-TECHNOLOGY,5.19
+SEO Specialist,ARTS,5.71
+SEO Specialist,BANKING,4.18
+SEO Specialist,AVIATION,3.87
+SEO Specialist,CHEF,1.96
+SEO Specialist,HR,3.97
+SEO Specialist,FITNESS,1.92
+SEO Specialist,BANKING,7.49
+SEO Specialist,TEACHER,3.09
+SEO Specialist,HEALTHCARE,0.1
+SEO Specialist,BANKING,1.17
+SEO Specialist,SALES,4.1
+SEO Specialist,CHEF,4.06
+SEO Specialist,ENGINEERING,6.86
+SEO Specialist,DESIGNER,1.91
+SEO Specialist,HR,4.63
+SEO Specialist,ADVOCATE,4.7
+SEO Specialist,CONSULTANT,8.12
+SEO Specialist,ENGINEERING,4.1
+SEO Specialist,HEALTHCARE,4.87
+SEO Specialist,CHEF,0.93
+SEO Specialist,INFORMATION-TECHNOLOGY,6.07
+SEO Specialist,HEALTHCARE,4.3
+SEO Specialist,ACCOUNTANT,3.64
+SEO Specialist,APPAREL,4.57
+SEO Specialist,AVIATION,6.5
+SEO Specialist,INFORMATION-TECHNOLOGY,3.33
+SEO Specialist,DIGITAL-MEDIA,3.42
+SEO Specialist,FINANCE,4.06
+SEO Specialist,PUBLIC-RELATIONS,9.94
+SEO Specialist,CHEF,3.16
+SEO Specialist,FINANCE,7.58
+SEO Specialist,CHEF,3.74
+SEO Specialist,ENGINEERING,5.26
+SEO Specialist,FINANCE,5.67
+SEO Specialist,DIGITAL-MEDIA,3.37
+SEO Specialist,FINANCE,10.55
+SEO Specialist,BUSINESS-DEVELOPMENT,8.91
+SEO Specialist,CHEF,3.99
+SEO Specialist,AVIATION,5.49
+SEO Specialist,PUBLIC-RELATIONS,7.18
+SEO Specialist,AVIATION,5.43
+SEO Specialist,ACCOUNTANT,6.79
+SEO Specialist,FITNESS,3.26
+SEO Specialist,ADVOCATE,4.2
+SEO Specialist,DIGITAL-MEDIA,3.97
+SEO Specialist,ACCOUNTANT,4.77
+SEO Specialist,AVIATION,5.59
+SEO Specialist,INFORMATION-TECHNOLOGY,5.44
+SEO Specialist,FITNESS,2.98
+SEO Specialist,PUBLIC-RELATIONS,2.68
+SEO Specialist,ADVOCATE,2.7
+SEO Specialist,BUSINESS-DEVELOPMENT,7.07
+SEO Specialist,TEACHER,0.18
+SEO Specialist,APPAREL,5.89
+SEO Specialist,TEACHER,2.52
+SEO Specialist,BUSINESS-DEVELOPMENT,4.24
+SEO Specialist,APPAREL,4.78
+SEO Specialist,TEACHER,2.48
+SEO Specialist,AUTOMOBILE,2.96
+SEO Specialist,CONSULTANT,4.23
+Family Lawyer,PUBLIC-RELATIONS,2.7
+Family Lawyer,CONSTRUCTION,2.79
+Family Lawyer,BPO,3.78
+Family Lawyer,INFORMATION-TECHNOLOGY,3.5
+Family Lawyer,ADVOCATE,9.12
+Family Lawyer,ARTS,0.68
+Family Lawyer,CONSULTANT,4.89
+Family Lawyer,TEACHER,4.01
+Family Lawyer,DESIGNER,3.82
+Family Lawyer,ENGINEERING,1.59
+Family Lawyer,DIGITAL-MEDIA,6.87
+Family Lawyer,DESIGNER,2.96
+Family Lawyer,CHEF,3.76
+Family Lawyer,APPAREL,4.59
+Family Lawyer,BUSINESS-DEVELOPMENT,0.29
+Family Lawyer,FINANCE,4.57
+Family Lawyer,CHEF,1.54
+Family Lawyer,INFORMATION-TECHNOLOGY,3.02
+Family Lawyer,CONSULTANT,4.94
+Family Lawyer,ADVOCATE,6.04
+Family Lawyer,HR,2.28
+Family Lawyer,AVIATION,3.3
+Family Lawyer,CONSTRUCTION,4.17
+Family Lawyer,ARTS,1.6
+Family Lawyer,ADVOCATE,3.79
+Family Lawyer,ACCOUNTANT,2.72
+Family Lawyer,SALES,1.98
+Family Lawyer,CONSULTANT,5.58
+Family Lawyer,ADVOCATE,5.38
+Family Lawyer,AVIATION,4.06
+Family Lawyer,AVIATION,3.17
+Family Lawyer,ARTS,4.44
+Family Lawyer,CHEF,1.91
+Family Lawyer,HEALTHCARE,1.96
+Family Lawyer,CONSTRUCTION,1.93
+Family Lawyer,TEACHER,5.11
+Family Lawyer,ACCOUNTANT,2.19
+Family Lawyer,AVIATION,2.92
+Family Lawyer,CONSTRUCTION,1.88
+Family Lawyer,INFORMATION-TECHNOLOGY,5.22
+Family Lawyer,ARTS,1.92
+Family Lawyer,BANKING,3.68
+Family Lawyer,AVIATION,-0.42
+Family Lawyer,CHEF,3.76
+Family Lawyer,HR,2.55
+Family Lawyer,FITNESS,0.16
+Family Lawyer,BANKING,4.57
+Family Lawyer,TEACHER,-0.53
+Family Lawyer,HEALTHCARE,0.79
+Family Lawyer,BANKING,5.82
+Family Lawyer,SALES,-0.08
+Family Lawyer,CHEF,6.48
+Family Lawyer,ENGINEERING,-0.55
+Family Lawyer,DESIGNER,1.48
+Family Lawyer,HR,2.11
+Family Lawyer,ADVOCATE,4.58
+Family Lawyer,CONSULTANT,3.38
+Family Lawyer,ENGINEERING,0.93
+Family Lawyer,HEALTHCARE,6.39
+Family Lawyer,CHEF,2.66
+Family Lawyer,INFORMATION-TECHNOLOGY,3.74
+Family Lawyer,HEALTHCARE,4.33
+Family Lawyer,ACCOUNTANT,2.78
+Family Lawyer,APPAREL,2.95
+Family Lawyer,AVIATION,5.38
+Family Lawyer,INFORMATION-TECHNOLOGY,2.05
+Family Lawyer,DIGITAL-MEDIA,6.54
+Family Lawyer,FINANCE,2.47
+Family Lawyer,PUBLIC-RELATIONS,5.9
+Family Lawyer,CHEF,0.34
+Family Lawyer,FINANCE,2.29
+Family Lawyer,CHEF,1.04
+Family Lawyer,ENGINEERING,2.33
+Family Lawyer,FINANCE,1.68
+Family Lawyer,DIGITAL-MEDIA,3.8
+Family Lawyer,FINANCE,3.43
+Family Lawyer,BUSINESS-DEVELOPMENT,4.06
+Family Lawyer,CHEF,1.28
+Family Lawyer,AVIATION,2.16
+Family Lawyer,PUBLIC-RELATIONS,4.5
+Family Lawyer,AVIATION,2.4
+Family Lawyer,ACCOUNTANT,1.67
+Family Lawyer,FITNESS,3.68
+Family Lawyer,ADVOCATE,5.47
+Family Lawyer,DIGITAL-MEDIA,3.01
+Family Lawyer,ACCOUNTANT,3.52
+Family Lawyer,AVIATION,4.64
+Family Lawyer,INFORMATION-TECHNOLOGY,5.09
+Family Lawyer,FITNESS,3.59
+Family Lawyer,PUBLIC-RELATIONS,6.78
+Family Lawyer,ADVOCATE,3.12
+Family Lawyer,BUSINESS-DEVELOPMENT,3.19
+Family Lawyer,TEACHER,2.83
+Family Lawyer,APPAREL,0.17
+Family Lawyer,TEACHER,4.12
+Family Lawyer,BUSINESS-DEVELOPMENT,2.01
+Family Lawyer,APPAREL,6.28
+Family Lawyer,TEACHER,4.04
+Family Lawyer,AUTOMOBILE,5.05
+Family Lawyer,CONSULTANT,3.33
+Data Entry Clerk,PUBLIC-RELATIONS,0.7
+Data Entry Clerk,CONSTRUCTION,3.19
+Data Entry Clerk,BPO,7.57
+Data Entry Clerk,INFORMATION-TECHNOLOGY,4.67
+Data Entry Clerk,ADVOCATE,4.82
+Data Entry Clerk,ARTS,4.48
+Data Entry Clerk,CONSULTANT,7.63
+Data Entry Clerk,TEACHER,2.25
+Data Entry Clerk,DESIGNER,5.15
+Data Entry Clerk,ENGINEERING,1.98
+Data Entry Clerk,DIGITAL-MEDIA,0.46
+Data Entry Clerk,DESIGNER,5.89
+Data Entry Clerk,CHEF,5.71
+Data Entry Clerk,APPAREL,3.88
+Data Entry Clerk,BUSINESS-DEVELOPMENT,5.11
+Data Entry Clerk,FINANCE,3.02
+Data Entry Clerk,CHEF,3.74
+Data Entry Clerk,INFORMATION-TECHNOLOGY,7.1
+Data Entry Clerk,CONSULTANT,6.97
+Data Entry Clerk,ADVOCATE,5.4
+Data Entry Clerk,HR,3.96
+Data Entry Clerk,AVIATION,4.92
+Data Entry Clerk,CONSTRUCTION,5.74
+Data Entry Clerk,ARTS,5.45
+Data Entry Clerk,ADVOCATE,2.95
+Data Entry Clerk,ACCOUNTANT,9.64
+Data Entry Clerk,SALES,9.85
+Data Entry Clerk,CONSULTANT,3.88
+Data Entry Clerk,ADVOCATE,8.27
+Data Entry Clerk,AVIATION,6.72
+Data Entry Clerk,AVIATION,4.36
+Data Entry Clerk,ARTS,3.47
+Data Entry Clerk,CHEF,4.1
+Data Entry Clerk,HEALTHCARE,4.42
+Data Entry Clerk,CONSTRUCTION,6.76
+Data Entry Clerk,TEACHER,4.14
+Data Entry Clerk,ACCOUNTANT,8.45
+Data Entry Clerk,AVIATION,4.46
+Data Entry Clerk,CONSTRUCTION,4.29
+Data Entry Clerk,INFORMATION-TECHNOLOGY,9.58
+Data Entry Clerk,ARTS,2.42
+Data Entry Clerk,BANKING,4.4
+Data Entry Clerk,AVIATION,5.48
+Data Entry Clerk,CHEF,8.41
+Data Entry Clerk,HR,4.58
+Data Entry Clerk,FITNESS,0.33
+Data Entry Clerk,BANKING,5.18
+Data Entry Clerk,TEACHER,4.9
+Data Entry Clerk,HEALTHCARE,5.6
+Data Entry Clerk,BANKING,4.96
+Data Entry Clerk,SALES,5.22
+Data Entry Clerk,CHEF,6.12
+Data Entry Clerk,ENGINEERING,1.29
+Data Entry Clerk,DESIGNER,8.98
+Data Entry Clerk,HR,7.0
+Data Entry Clerk,ADVOCATE,6.04
+Data Entry Clerk,CONSULTANT,3.18
+Data Entry Clerk,ENGINEERING,2.09
+Data Entry Clerk,HEALTHCARE,5.48
+Data Entry Clerk,CHEF,6.61
+Data Entry Clerk,INFORMATION-TECHNOLOGY,7.71
+Data Entry Clerk,HEALTHCARE,2.96
+Data Entry Clerk,ACCOUNTANT,8.77
+Data Entry Clerk,APPAREL,7.44
+Data Entry Clerk,AVIATION,9.06
+Data Entry Clerk,INFORMATION-TECHNOLOGY,3.19
+Data Entry Clerk,DIGITAL-MEDIA,3.8
+Data Entry Clerk,FINANCE,11.49
+Data Entry Clerk,PUBLIC-RELATIONS,6.54
+Data Entry Clerk,CHEF,3.9
+Data Entry Clerk,FINANCE,5.24
+Data Entry Clerk,CHEF,2.83
+Data Entry Clerk,ENGINEERING,3.17
+Data Entry Clerk,FINANCE,6.62
+Data Entry Clerk,DIGITAL-MEDIA,5.12
+Data Entry Clerk,FINANCE,4.51
+Data Entry Clerk,BUSINESS-DEVELOPMENT,5.63
+Data Entry Clerk,CHEF,2.27
+Data Entry Clerk,AVIATION,6.17
+Data Entry Clerk,PUBLIC-RELATIONS,2.34
+Data Entry Clerk,AVIATION,9.93
+Data Entry Clerk,ACCOUNTANT,6.59
+Data Entry Clerk,FITNESS,4.72
+Data Entry Clerk,ADVOCATE,9.13
+Data Entry Clerk,DIGITAL-MEDIA,2.32
+Data Entry Clerk,ACCOUNTANT,9.5
+Data Entry Clerk,AVIATION,5.16
+Data Entry Clerk,INFORMATION-TECHNOLOGY,9.85
+Data Entry Clerk,FITNESS,4.81
+Data Entry Clerk,PUBLIC-RELATIONS,3.06
+Data Entry Clerk,ADVOCATE,6.17
+Data Entry Clerk,BUSINESS-DEVELOPMENT,4.79
+Data Entry Clerk,TEACHER,2.22
+Data Entry Clerk,APPAREL,1.59
+Data Entry Clerk,TEACHER,3.29
+Data Entry Clerk,BUSINESS-DEVELOPMENT,2.77
+Data Entry Clerk,APPAREL,5.82
+Data Entry Clerk,TEACHER,2.81
+Data Entry Clerk,AUTOMOBILE,5.3
+Data Entry Clerk,CONSULTANT,7.8
+Procurement Manager,PUBLIC-RELATIONS,2.28
+Procurement Manager,CONSTRUCTION,9.81
+Procurement Manager,BPO,10.42
+Procurement Manager,INFORMATION-TECHNOLOGY,8.56
+Procurement Manager,ADVOCATE,7.59
+Procurement Manager,ARTS,4.87
+Procurement Manager,CONSULTANT,10.9
+Procurement Manager,TEACHER,7.86
+Procurement Manager,DESIGNER,14.18
+Procurement Manager,ENGINEERING,9.2
+Procurement Manager,DIGITAL-MEDIA,8.15
+Procurement Manager,DESIGNER,7.13
+Procurement Manager,CHEF,8.82
+Procurement Manager,APPAREL,6.38
+Procurement Manager,BUSINESS-DEVELOPMENT,10.43
+Procurement Manager,FINANCE,14.63
+Procurement Manager,CHEF,4.95
+Procurement Manager,INFORMATION-TECHNOLOGY,11.83
+Procurement Manager,CONSULTANT,16.49
+Procurement Manager,ADVOCATE,8.04
+Procurement Manager,HR,7.4
+Procurement Manager,AVIATION,6.38
+Procurement Manager,CONSTRUCTION,12.5
+Procurement Manager,ARTS,9.56
+Procurement Manager,ADVOCATE,7.15
+Procurement Manager,ACCOUNTANT,13.98
+Procurement Manager,SALES,9.78
+Procurement Manager,CONSULTANT,8.62
+Procurement Manager,ADVOCATE,10.01
+Procurement Manager,AVIATION,8.59
+Procurement Manager,AVIATION,13.01
+Procurement Manager,ARTS,12.76
+Procurement Manager,CHEF,6.89
+Procurement Manager,HEALTHCARE,10.01
+Procurement Manager,CONSTRUCTION,9.84
+Procurement Manager,TEACHER,6.82
+Procurement Manager,ACCOUNTANT,13.28
+Procurement Manager,AVIATION,11.21
+Procurement Manager,CONSTRUCTION,13.19
+Procurement Manager,INFORMATION-TECHNOLOGY,13.97
+Procurement Manager,ARTS,7.44
+Procurement Manager,BANKING,10.79
+Procurement Manager,AVIATION,8.99
+Procurement Manager,CHEF,7.52
+Procurement Manager,HR,11.02
+Procurement Manager,FITNESS,3.5
+Procurement Manager,BANKING,14.64
+Procurement Manager,TEACHER,4.79
+Procurement Manager,HEALTHCARE,4.8
+Procurement Manager,BANKING,8.62
+Procurement Manager,SALES,8.03
+Procurement Manager,CHEF,9.72
+Procurement Manager,ENGINEERING,9.89
+Procurement Manager,DESIGNER,10.31
+Procurement Manager,HR,11.33
+Procurement Manager,ADVOCATE,10.26
+Procurement Manager,CONSULTANT,10.71
+Procurement Manager,ENGINEERING,10.75
+Procurement Manager,HEALTHCARE,10.03
+Procurement Manager,CHEF,10.06
+Procurement Manager,INFORMATION-TECHNOLOGY,11.52
+Procurement Manager,HEALTHCARE,6.97
+Procurement Manager,ACCOUNTANT,11.13
+Procurement Manager,APPAREL,9.1
+Procurement Manager,AVIATION,14.46
+Procurement Manager,INFORMATION-TECHNOLOGY,7.32
+Procurement Manager,DIGITAL-MEDIA,2.94
+Procurement Manager,FINANCE,11.74
+Procurement Manager,PUBLIC-RELATIONS,8.16
+Procurement Manager,CHEF,5.55
+Procurement Manager,FINANCE,14.03
+Procurement Manager,CHEF,4.97
+Procurement Manager,ENGINEERING,6.33
+Procurement Manager,FINANCE,12.93
+Procurement Manager,DIGITAL-MEDIA,7.5
+Procurement Manager,FINANCE,14.23
+Procurement Manager,BUSINESS-DEVELOPMENT,14.38
+Procurement Manager,CHEF,7.18
+Procurement Manager,AVIATION,9.72
+Procurement Manager,PUBLIC-RELATIONS,7.24
+Procurement Manager,AVIATION,6.65
+Procurement Manager,ACCOUNTANT,14.37
+Procurement Manager,FITNESS,7.83
+Procurement Manager,ADVOCATE,10.35
+Procurement Manager,DIGITAL-MEDIA,4.22
+Procurement Manager,ACCOUNTANT,13.15
+Procurement Manager,AVIATION,12.56
+Procurement Manager,INFORMATION-TECHNOLOGY,10.74
+Procurement Manager,FITNESS,6.92
+Procurement Manager,PUBLIC-RELATIONS,7.74
+Procurement Manager,ADVOCATE,9.47
+Procurement Manager,BUSINESS-DEVELOPMENT,12.95
+Procurement Manager,TEACHER,5.78
+Procurement Manager,APPAREL,8.56
+Procurement Manager,TEACHER,6.33
+Procurement Manager,BUSINESS-DEVELOPMENT,10.84
+Procurement Manager,APPAREL,6.63
+Procurement Manager,TEACHER,8.74
+Procurement Manager,AUTOMOBILE,8.94
+Procurement Manager,CONSULTANT,10.27
+Speech Therapist,PUBLIC-RELATIONS,2.55
+Speech Therapist,CONSTRUCTION,1.52
+Speech Therapist,BPO,1.95
+Speech Therapist,INFORMATION-TECHNOLOGY,1.47
+Speech Therapist,ADVOCATE,4.35
+Speech Therapist,ARTS,4.16
+Speech Therapist,CONSULTANT,2.52
+Speech Therapist,TEACHER,6.82
+Speech Therapist,DESIGNER,1.84
+Speech Therapist,ENGINEERING,1.98
+Speech Therapist,DIGITAL-MEDIA,4.64
+Speech Therapist,DESIGNER,2.0
+Speech Therapist,CHEF,1.15
+Speech Therapist,APPAREL,3.4
+Speech Therapist,BUSINESS-DEVELOPMENT,2.06
+Speech Therapist,FINANCE,3.23
+Speech Therapist,CHEF,0.55
+Speech Therapist,INFORMATION-TECHNOLOGY,3.77
+Speech Therapist,CONSULTANT,3.08
+Speech Therapist,ADVOCATE,5.53
+Speech Therapist,HR,3.33
+Speech Therapist,AVIATION,1.91
+Speech Therapist,CONSTRUCTION,2.93
+Speech Therapist,ARTS,1.05
+Speech Therapist,ADVOCATE,9.36
+Speech Therapist,ACCOUNTANT,0.4
+Speech Therapist,SALES,0.81
+Speech Therapist,CONSULTANT,4.41
+Speech Therapist,ADVOCATE,4.21
+Speech Therapist,AVIATION,3.66
+Speech Therapist,AVIATION,2.76
+Speech Therapist,ARTS,1.43
+Speech Therapist,CHEF,1.12
+Speech Therapist,HEALTHCARE,3.75
+Speech Therapist,CONSTRUCTION,2.15
+Speech Therapist,TEACHER,16.95
+Speech Therapist,ACCOUNTANT,1.02
+Speech Therapist,AVIATION,1.35
+Speech Therapist,CONSTRUCTION,0.45
+Speech Therapist,INFORMATION-TECHNOLOGY,2.93
+Speech Therapist,ARTS,3.39
+Speech Therapist,BANKING,2.02
+Speech Therapist,AVIATION,-0.14
+Speech Therapist,CHEF,1.59
+Speech Therapist,HR,1.34
+Speech Therapist,FITNESS,7.47
+Speech Therapist,BANKING,3.07
+Speech Therapist,TEACHER,3.44
+Speech Therapist,HEALTHCARE,4.22
+Speech Therapist,BANKING,10.83
+Speech Therapist,SALES,0.18
+Speech Therapist,CHEF,3.42
+Speech Therapist,ENGINEERING,-0.42
+Speech Therapist,DESIGNER,1.38
+Speech Therapist,HR,3.25
+Speech Therapist,ADVOCATE,11.31
+Speech Therapist,CONSULTANT,2.28
+Speech Therapist,ENGINEERING,0.33
+Speech Therapist,HEALTHCARE,8.61
+Speech Therapist,CHEF,1.87
+Speech Therapist,INFORMATION-TECHNOLOGY,2.5
+Speech Therapist,HEALTHCARE,3.8
+Speech Therapist,ACCOUNTANT,0.72
+Speech Therapist,APPAREL,3.02
+Speech Therapist,AVIATION,1.47
+Speech Therapist,INFORMATION-TECHNOLOGY,3.93
+Speech Therapist,DIGITAL-MEDIA,2.21
+Speech Therapist,FINANCE,1.77
+Speech Therapist,PUBLIC-RELATIONS,3.55
+Speech Therapist,CHEF,0.24
+Speech Therapist,FINANCE,-0.35
+Speech Therapist,CHEF,1.53
+Speech Therapist,ENGINEERING,2.66
+Speech Therapist,FINANCE,0.28
+Speech Therapist,DIGITAL-MEDIA,0.57
+Speech Therapist,FINANCE,0.0
+Speech Therapist,BUSINESS-DEVELOPMENT,1.58
+Speech Therapist,CHEF,-0.6
+Speech Therapist,AVIATION,-0.32
+Speech Therapist,PUBLIC-RELATIONS,2.18
+Speech Therapist,AVIATION,0.89
+Speech Therapist,ACCOUNTANT,1.3
+Speech Therapist,FITNESS,2.44
+Speech Therapist,ADVOCATE,4.07
+Speech Therapist,DIGITAL-MEDIA,3.53
+Speech Therapist,ACCOUNTANT,1.38
+Speech Therapist,AVIATION,0.79
+Speech Therapist,INFORMATION-TECHNOLOGY,1.54
+Speech Therapist,FITNESS,4.03
+Speech Therapist,PUBLIC-RELATIONS,6.49
+Speech Therapist,ADVOCATE,2.43
+Speech Therapist,BUSINESS-DEVELOPMENT,1.74
+Speech Therapist,TEACHER,14.84
+Speech Therapist,APPAREL,0.25
+Speech Therapist,TEACHER,8.68
+Speech Therapist,BUSINESS-DEVELOPMENT,2.52
+Speech Therapist,APPAREL,4.96
+Speech Therapist,TEACHER,10.33
+Speech Therapist,AUTOMOBILE,3.12
+Speech Therapist,CONSULTANT,5.03
+Personal Assistant,PUBLIC-RELATIONS,6.98
+Personal Assistant,CONSTRUCTION,10.43
+Personal Assistant,BPO,11.46
+Personal Assistant,INFORMATION-TECHNOLOGY,8.99
+Personal Assistant,ADVOCATE,11.01
+Personal Assistant,ARTS,6.64
+Personal Assistant,CONSULTANT,11.3
+Personal Assistant,TEACHER,8.32
+Personal Assistant,DESIGNER,10.75
+Personal Assistant,ENGINEERING,5.54
+Personal Assistant,DIGITAL-MEDIA,8.71
+Personal Assistant,DESIGNER,10.08
+Personal Assistant,CHEF,11.84
+Personal Assistant,APPAREL,10.12
+Personal Assistant,BUSINESS-DEVELOPMENT,5.82
+Personal Assistant,FINANCE,10.22
+Personal Assistant,CHEF,8.6
+Personal Assistant,INFORMATION-TECHNOLOGY,12.82
+Personal Assistant,CONSULTANT,11.15
+Personal Assistant,ADVOCATE,9.94
+Personal Assistant,HR,12.89
+Personal Assistant,AVIATION,11.77
+Personal Assistant,CONSTRUCTION,11.76
+Personal Assistant,ARTS,11.99
+Personal Assistant,ADVOCATE,7.2
+Personal Assistant,ACCOUNTANT,13.3
+Personal Assistant,SALES,10.4
+Personal Assistant,CONSULTANT,10.36
+Personal Assistant,ADVOCATE,12.2
+Personal Assistant,AVIATION,9.42
+Personal Assistant,AVIATION,10.27
+Personal Assistant,ARTS,11.93
+Personal Assistant,CHEF,10.01
+Personal Assistant,HEALTHCARE,6.24
+Personal Assistant,CONSTRUCTION,10.1
+Personal Assistant,TEACHER,8.31
+Personal Assistant,ACCOUNTANT,10.63
+Personal Assistant,AVIATION,11.23
+Personal Assistant,CONSTRUCTION,9.68
+Personal Assistant,INFORMATION-TECHNOLOGY,12.85
+Personal Assistant,ARTS,10.72
+Personal Assistant,BANKING,8.74
+Personal Assistant,AVIATION,9.58
+Personal Assistant,CHEF,10.04
+Personal Assistant,HR,12.18
+Personal Assistant,FITNESS,9.5
+Personal Assistant,BANKING,10.95
+Personal Assistant,TEACHER,5.18
+Personal Assistant,HEALTHCARE,8.59
+Personal Assistant,BANKING,10.16
+Personal Assistant,SALES,10.21
+Personal Assistant,CHEF,11.27
+Personal Assistant,ENGINEERING,6.71
+Personal Assistant,DESIGNER,8.42
+Personal Assistant,HR,15.33
+Personal Assistant,ADVOCATE,9.31
+Personal Assistant,CONSULTANT,9.78
+Personal Assistant,ENGINEERING,7.83
+Personal Assistant,HEALTHCARE,14.24
+Personal Assistant,CHEF,10.62
+Personal Assistant,INFORMATION-TECHNOLOGY,12.65
+Personal Assistant,HEALTHCARE,9.23
+Personal Assistant,ACCOUNTANT,11.63
+Personal Assistant,APPAREL,11.98
+Personal Assistant,AVIATION,11.01
+Personal Assistant,INFORMATION-TECHNOLOGY,10.29
+Personal Assistant,DIGITAL-MEDIA,10.25
+Personal Assistant,FINANCE,12.79
+Personal Assistant,PUBLIC-RELATIONS,11.25
+Personal Assistant,CHEF,7.65
+Personal Assistant,FINANCE,10.83
+Personal Assistant,CHEF,10.42
+Personal Assistant,ENGINEERING,8.07
+Personal Assistant,FINANCE,12.0
+Personal Assistant,DIGITAL-MEDIA,9.87
+Personal Assistant,FINANCE,9.19
+Personal Assistant,BUSINESS-DEVELOPMENT,9.41
+Personal Assistant,CHEF,4.77
+Personal Assistant,AVIATION,9.58
+Personal Assistant,PUBLIC-RELATIONS,9.97
+Personal Assistant,AVIATION,10.03
+Personal Assistant,ACCOUNTANT,12.08
+Personal Assistant,FITNESS,10.51
+Personal Assistant,ADVOCATE,11.55
+Personal Assistant,DIGITAL-MEDIA,7.79
+Personal Assistant,ACCOUNTANT,11.03
+Personal Assistant,AVIATION,10.61
+Personal Assistant,INFORMATION-TECHNOLOGY,10.81
+Personal Assistant,FITNESS,10.91
+Personal Assistant,PUBLIC-RELATIONS,10.91
+Personal Assistant,ADVOCATE,10.3
+Personal Assistant,BUSINESS-DEVELOPMENT,11.15
+Personal Assistant,TEACHER,4.79
+Personal Assistant,APPAREL,7.29
+Personal Assistant,TEACHER,8.77
+Personal Assistant,BUSINESS-DEVELOPMENT,9.12
+Personal Assistant,APPAREL,10.79
+Personal Assistant,TEACHER,10.65
+Personal Assistant,AUTOMOBILE,10.15
+Personal Assistant,CONSULTANT,14.88
